@@ -1,0 +1,19 @@
+Welcome to the Directory wiki!
+
+Just keeping track of feature list:
+- role management - see corresponding package - meteor role
+	- admin - done sept 16
+	- members manager - added role sept 16
+	- committees manager (version 1.2)
+	- committee manager (version 1.2) for each committee
+	- role management page for admin only (version 1.1)
+		- admin->user manager
+
+— secure database access using simple security package - base security added sept 16
+
+version 1.2/1.3
+- make forms more secure by increasing validation - see auto form package with Collection2
+- email account creation via google directory api upon member profile creation
+- org chart auto generation
+- welcome package admin and auto send upon account creation
+- auto invite to slack channels
