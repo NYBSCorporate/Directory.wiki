@@ -14,6 +14,6 @@ Just keeping track of feature list:
 version 1.2/1.3
 - make forms more secure by increasing validation - see auto form package with Collection2
 - email account creation via google directory api upon member profile creation
-- org chart auto generation
+- org chart auto generation (canvas)
 - welcome package admin and auto send upon account creation
 - auto invite to slack channels
