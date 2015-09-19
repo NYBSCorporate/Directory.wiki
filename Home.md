@@ -10,7 +10,8 @@ Just keeping track of feature list:
 		- admin->user manager
 
 — secure database access using simple security package - base security added sept 16
-
+- ssl support & cert deployed - done
+- mup config - done
 version 1.2/1.3
 - make forms more secure by increasing validation - see auto form package with Collection2
 - email account creation via google directory api upon member profile creation
