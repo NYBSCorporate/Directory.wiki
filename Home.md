@@ -13,8 +13,11 @@ Just keeping track of feature list:
 - ssl support & cert deployed - done sept 19
 - mup config - done sept 18
 
+version 1.1
+- make forms more secure by increasing validation - see auto form package with Collection2 - done sept 25
+
+
 version 1.2/1.3
-- make forms more secure by increasing validation - see auto form package with Collection2
 - email account creation via google directory api upon member profile creation
 - org chart auto generation (canvas)
 - welcome package admin and auto send upon account creation
