@@ -15,10 +15,10 @@ Just keeping track of feature list:
 
 version 1.1
 - make forms more secure by increasing validation - see auto form package with Collection2 - done sept 25
-
+- org chart auto generation (google js api) - done sept 26
 
 version 1.2/1.3
 - email account creation via google directory api upon member profile creation
-- org chart auto generation (canvas)
 - welcome package admin and auto send upon account creation
 - auto invite to slack channels
+- dropbox invite upon account creation and committee joining? (Dropbox's API seems limited to send only the link to the folder, not a proper invite...so TBD)
